@@ -1,4 +1,62 @@
-# BRUCIUS Privacy Policy
+# BRUCIUS Legal Documents
+
+- [Terms of Service](#terms-of-service)
+- [Privacy Policy](#privacy-policy)
+
+# Terms of Service
+
+**Last updated:** December 19, 2026
+
+These terms govern the use of the Discord bot BRUCIUS (application ID `1427622031029174452`), developed and operated by Luigi Colantuono. By adding BRUCIUS to a server or using its features, you accept these terms. If you do not accept them, do not use the bot and remove it from your server.
+
+## The service
+
+BRUCIUS provides community management features for Discord servers, including moderation, server protection, tickets, giveaways, rankings and notifications. Some features may be unavailable, for example when they depend on permissions granted by Discord or on third-party services.
+
+## Requirements
+
+You must meet the minimum age required by Discord in your country and comply with Discord's [Terms of Service](https://discord.com/terms) and [Community Guidelines](https://discord.com/guidelines). To add the bot to a server, you must have permission to manage that server.
+
+## Acceptable use
+
+You may not use BRUCIUS to:
+
+- break the law or Discord's rules;
+- harass others, or distribute spam, scams, malware or illegal content;
+- exploit bugs, overload the service, or bypass its limits or security measures;
+- access data or servers without authorization.
+
+## Server administrators
+
+Administrators choose which features to enable and are responsible for their configuration, the content they enter and the permissions they give the bot. Automatic moderation features can delete messages and remove, time out or ban members according to these settings, and can make mistakes. Administrators should check the settings and review the actions taken.
+
+## Third-party services
+
+BRUCIUS relies on Discord and shows information from services such as Twitch, YouTube, Kick, Epic Games and Steam. These services have their own terms, and we do not control their content or availability. BRUCIUS is not affiliated with or endorsed by Discord or these services.
+
+## Availability and changes
+
+We may change, suspend or discontinue the bot or any of its features at any time. We do not guarantee that the service will be uninterrupted or that stored data will be preserved.
+
+## Suspension
+
+We may block users or servers that violate these terms or put the service at risk. You can stop using BRUCIUS at any time by removing it from your server.
+
+## Liability
+
+BRUCIUS is provided "as is", without warranties of any kind. To the extent permitted by law, we are not liable for indirect damages, loss of data, or the consequences of how the bot is configured. Nothing in these terms limits liability or consumer rights that cannot be limited by law.
+
+## Changes to these terms
+
+We will publish any changes on this page and update the date above. If you continue to use BRUCIUS after a change, you accept the updated terms.
+
+## Contact
+
+For questions about these terms, use the support server linked on the [BRUCIUS page](https://dsc.sh/b/1427622031029174452).
+
+---
+
+# Privacy Policy
 
 **Last updated:** December 19, 2026
 
